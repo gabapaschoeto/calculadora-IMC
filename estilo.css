@@ -1,0 +1,35 @@
+/*C SS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    padding: 20px;
+    font-size: 25px;
+    font-family: 'Tahoma', Verdana, sans-serif;
+    line-height: 1.6;
+    color:rgb(21, 29, 37);
+    background-color: rgb(255, 255, 255);
+}
+
+input {
+    font-size: 20px;
+}
+
+p {
+    margin: 15px;
+    color:rgb(255, 0, 225)
+}
+
+/*Button hover*/
+
+button{
+    margin: 20px;
+    font-size: 22px;
+}
+
+button:hover {
+    background-color: rgb(255, 0, 225);
+    cursor: pointer;
+}
